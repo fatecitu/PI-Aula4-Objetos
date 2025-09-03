@@ -19,13 +19,14 @@
             <input type="text" id="descricao" placeholder="Descrição do produto" />
             <label>Preço</label>
             <input type="number" id="preco" step="0.01" placeholder="0.00" />
-            <button onclick="adicionarProduto()"> ➕Adicionar</button>
+            <button onclick="adicionarProduto(event)"> ➕Adicionar</button>
             <button class="btn-secondary" onclick="limpar()"> 🧹Limpar</button>
         </form>
         <!-- lista dinâmica -->
         <ul id="lista"></ul>
     </div>
-
+<!-- Carregando o JS -->
+ <script src="js/produtos.js"></script>
 </body>
 
 </html>
